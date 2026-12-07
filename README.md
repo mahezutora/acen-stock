@@ -1,0 +1,1 @@
+halo ini rencanaku saat ini mau bikin acen stock dari awal pake rust, nantikan.
